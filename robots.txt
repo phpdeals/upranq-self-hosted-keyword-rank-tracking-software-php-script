@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://phpdeals.github.io/upranq-self-hosted-keyword-rank-tracking-software-php-script/sitemap.xml
